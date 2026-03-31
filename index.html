@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goodnight Swabrina</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@400;700&display=swap');body {
+        margin: 0;
+        padding: 0;
+        background: #000000;
+        font-family: 'Dancing Script', cursive;
+        color: #d4af37; /* Gold */
+        overflow-x: hidden;
+    }
+    .container {
+        max-width: 850px;
+        margin: 0 auto;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+        font-weight: 700;
+        color: #ffd700; /* Brighter gold */
+        text-shadow: 0 0 10px rgba(255,215,0,0.5);
+    }
+    p {
+        font-size: 1.8rem;
+        line-height: 2.3rem;
+        margin-top: 25px;
+        color: #f5e6a1;
+    }
+    .signature {
+        margin-top: 50px;
+        font-family: 'Pacifico', cursive;
+        font-size: 2.4rem;
+        color: #ffd700;
+        text-shadow: 0 0 8px rgba(255,215,0,0.6);
+    }
+    .floating-flower {
+        position: fixed;
+        width: 40px;
+        height: 40px;
+        background: url('https://png.pngtree.com/png-vector/20220614/ourmid/pngtree-flower-rose-gold-png-image_5099835.png');
+        background-size: cover;
+        animation: floatUp 8s linear infinite;
+        opacity: 0.8;
+    }
+    @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 0.9; }
+        100% { transform: translateY(-120vh) scale(1.3); opacity: 0; }
+    }
+</style>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Goodnight Swabrina ❤️</h1>
+        <p>
+            Hey Swabrina...<br>
+            As the night settles in, I just want to remind you how precious you are to me.<br>
+            I'm always here — to see your smile, to hold you close, to take care of you,
+            and to walk with you every step of this beautiful journey… including our incoming newborn. ❤️👶<br><br>
+            Rest well, my queen. You are loved more than words can ever say.
+        </p>
+        <div class="signature">— Keith</div>
+    </div><script>
+    function createFlower() {
+        const flower = document.createElement('div');
+        flower.className = 'floating-flower';
+        flower.style.left = Math.random() * 100 + 'vw';
+        flower.style.bottom = '-30px';
+        flower.style.animationDuration = 4 + Math.random() * 5 + 's';
+        document.body.appendChild(flower);
+        setTimeout(() => flower.remove(), 9000);
+    }
+    setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
